@@ -1,0 +1,30 @@
+[
+    {
+        "id": "lighting_correction",
+        "name": "Lighting Correction",
+        "icon": "Sun",
+        "description": "Brighten dark rooms, fix white balance, and add warm, inviting natural light while keeping the home strictly exactly consistent.",
+        "prompt": "Professional real estate photography. CRITICAL: Maintain the exact architectural structure, wall placements, and window shapes from the original perfectly consistent. Perfectly balanced indoor lighting. Bright, airy, and inviting atmosphere. Warm sunlight entering through windows. High dynamic range, crisp details, zero underexposed areas."
+    },
+    {
+        "id": "virtual_staging_modern",
+        "name": "Virtual Staging (Modern)",
+        "icon": "Home",
+        "description": "Add modern, sleek furniture and decor to an empty room, keeping the original home perfectly consistent.",
+        "prompt": "Virtually staged interior design. CRITICAL: Maintain the exact architectural structure, wall placements, and window shapes from the original perfectly consistent. High-end modern furniture, sleek minimalist decor, neutral color palette with stylish accents. Clean lines, contemporary art on walls, indoor plants. Photorealistic architectural visualization."
+    },
+    {
+        "id": "virtual_staging_cozy",
+        "name": "Virtual Staging (Cozy)",
+        "icon": "Coffee",
+        "description": "Add warm, comfortable furniture while keeping the room layout and walls strictly consistent.",
+        "prompt": "Virtually staged cozy interior. CRITICAL: Maintain the exact architectural structure, wall placements, and window shapes from the original perfectly consistent. Comfortable plush seating, warm textured rugs, inviting decor, soft ambient lighting. Lived-in yet pristine appearance. Warm woods, soft fabrics, welcoming atmosphere."
+    },
+    {
+        "id": "declutter_clean",
+        "name": "Declutter & Clean",
+        "icon": "Sparkles",
+        "description": "Remove messy objects, clothes, and distraction to show the bare potential without changing structure.",
+        "prompt": "Pristine, freshly cleaned interior room. CRITICAL: Maintain the exact architectural structure, wall placements, and window shapes from the original. RETAIN all existing major furniture pieces like beds, sofas, tables, and chairs. Remove ONLY clutter, stray clothes, garbage, personal belongings, and messy wires. Spotless floors and surfaces. Beautifully furnished but extremely neat. Professional real estate listing photo, 4k, architectural photography."
+    }
+]
